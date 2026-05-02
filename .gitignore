@@ -1,6 +1,6 @@
 # .gitignore
 
 .claude/
-.playwright/
+.playwright-mcp/
 
 output.md
