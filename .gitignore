@@ -1,0 +1,6 @@
+# .gitignore
+
+.claude/
+.playwright/*
+
+output.md
